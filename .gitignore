@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# DADOS SENSÍVEIS (Suas planilhas de faturamento e estoque da Deck22)
+data/
+core/transcricao_contexto.txt
+
+# CHAVES PRIVADAS E CONFIGURAÇÕES LOCAIS
+.env
+.vscode/
+*.pem
+.DS_Store
